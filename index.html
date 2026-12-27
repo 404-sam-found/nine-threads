@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nine Threads</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg id="threads" class="decor" aria-hidden="true" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"></svg>
+  <main>
+    <h1>Nine Threads</h1>
+    <p>Sudoku that explains its hints.</p>
+
+    <div class="controls">
+      <label>Level
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <button id="new">New puzzle</button>
+      <button id="hint">Hint</button>
+      <button id="erase">Erase</button>
+    </div>
+
+    <div id="board"></div>
+    <div id="pad"></div>
+    <p id="message" role="status"></p>
+
+    <section>
+      <h2>Where you asked for help</h2>
+      <ul id="skills"></ul>
+      <button id="reset">Reset</button>
+    </section>
+  </main>
+
+  <script src="background.js"></script>
+  <script src="solver.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
